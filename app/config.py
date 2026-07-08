@@ -38,3 +38,6 @@ class Settings(BaseSettings):
         return f"{self.BASE_URL}/api/login/callback"
 
     model_config = SettingsConfigDict(env_file=f"{BASE_DIR}/.env")
+
+
+settings = Settings()
